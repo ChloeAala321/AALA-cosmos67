@@ -1,6 +1,6 @@
 <?php get_header(); 
 
-// Include the Google Fonts for this specific template if they aren't already in your theme
+// DI KO MAGAWA SA WORDPRESS/ACF HUHU
 ?>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
